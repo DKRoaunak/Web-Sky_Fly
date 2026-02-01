@@ -1,0 +1,117 @@
+/* -------------------Footer-section----------------- */
+
+.footer {
+    padding: 5%;
+    margin: 0px;
+    background-color: rgba(21, 224, 180, 0.507);
+    margin-bottom: 0px;
+    overflow: hidden;
+}
+
+.main-footer-con{
+    display: flex;
+    /* border: 2px solid red; */
+}
+
+.logo-footer {
+    display: flex;
+}
+
+.logo-sky-fly-footer img {
+    width: 50px;
+    display: inline-block;
+}
+
+.logo-sky-fly-footer header {
+    display: flex;
+    font-family: 'Righteous', cursive;
+    font-size: 30px;
+    margin: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.footer-detail {
+    margin-top: 3%;
+    display: inline-flex;
+    align-items: center;
+}
+
+.footer-detail img {
+    width: 30px;
+}
+
+.footer-detail samp {
+    margin-left: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.main-footer-container{
+    display: inline-flex;
+    flex-direction: column;
+    /* border: 2px solid red; */
+}
+
+.footer-main-second-container{
+    position: absolute;
+    width: 50%;
+    overflow: hidden;
+    display: inline-flex;
+    /* border: 2px solid rgba(70, 201, 53, 0.61); */
+    right: 10px;
+    align-items: flex-start;
+}
+
+.footer-second-header h1{
+    font-size: 26px;
+}
+
+.footer-second-header samp{
+    padding: 2%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer-icon{
+
+    margin-top: 10px;
+}
+
+.Footer{
+    padding: 5%;
+    overflow: hidden;
+}
+
+@media(max-width: 800px) {
+
+    .footer-detail{
+        /* border:  2px solid red; */
+        display: flex;
+        flex-direction: row
+    }
+
+    .footer-detail img{
+        display: inline;
+        width: 5%;
+    }
+    
+    .footer-detail samp{
+        font-size: 16px;
+    }
+
+    .main-footer-con{
+        display: block;
+    }
+
+    .main-footer-container{
+        display: block;
+        position: static;
+    }
+    
+    .footer-main-second-container{
+        width: 100%;
+        position: static;
+        display: block;
+    }
+}

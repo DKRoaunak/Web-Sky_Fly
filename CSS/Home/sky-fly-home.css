@@ -1,0 +1,231 @@
+body {
+    margin: 0px;
+}
+
+.logo {
+    margin-left: 20px;
+    display: inline-flex;
+}
+
+.main-panal {
+    background-color: rgb(224, 255, 242);
+    padding: 20px;
+}
+
+.logo header {
+    font-family: 'Righteous', cursive;
+    font-size: 30px;
+    margin: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.logo:hover header {
+    font-size: 65px;
+}
+
+.logo img {
+    width: 50px;
+    transition: 0.5s;
+}
+
+.logo:hover img {
+    width: 80px;
+}
+
+.navigation-menu {
+    position: sticky;
+    z-index: 6;
+    top: 0px;
+}
+
+.body-section {
+    min-height: 100vh;
+    min-width: 100%;
+    background-image: linear-gradient(rgba(147, 233, 236, 0.5), rgba(147, 233, 236, 0.5)), url('/Drawable/airplane-main-img.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.navigation-menu .navigation {
+    position: absolute;
+    right: 20px;
+    top: 40px;
+}
+
+.navigation-li {
+    display: inline;
+    color: gray;
+    font-weight: bold;
+    font-family: sans-serif;
+    margin: 0 10px;
+    padding: 10px 15px;
+}
+
+.navigation-li:hover {
+    border-radius: 5px;
+    background-color: rgb(104, 233, 92);
+    color: black;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.active-navigation {
+    color: black;
+}
+
+.navigation ul {
+    display: inline-block;
+    margin: 0px;
+    padding: 0px;
+}
+
+.body {
+    width: 90%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.body-header {
+    font-family: sans-serif;
+    margin-bottom: 10px;
+    text-align: center;
+    justify-content: center;
+    font-size: 50px;
+    transition: 0.5s;
+}
+
+/* .body-header:hover {
+    font-size: 66px;
+} */
+
+.body-p {
+    text-align: center;
+    font-size: 25px;
+}
+
+.ancer {
+    padding: 10px 20px;
+    text-decoration: none;
+    position: absolute;
+    margin-top: 20px;
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    text-align: center;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 2px solid white;
+    border-radius: 5px;
+}
+
+.ancer:hover {
+    transition: 0.8s;
+    border: 2px solid rgb(104, 233, 92);
+    background-color: rgb(104, 233, 92);
+}
+.navigation .fa-solid-close{
+    display: none;
+}
+
+.fa-solid-plus{
+    display: none;
+}
+
+.main-panal .fa-solid-plus-div{
+    display: none;
+}
+
+
+@media(max-width: 700px) {
+
+    .logo{
+        align-items: center;
+    }
+
+    .logo .logo-sky-fly:hover{
+        font-size: medium;
+    }
+
+    .logo-sky-fly header{
+        font-size: 30px;
+    }
+
+    .logo-sky-fly img{
+        width: 40px;
+    }
+
+    .navigation-menu .navigation {
+        position: absolute;
+        right: -200px;
+        top: 0px;
+    }
+
+    .logo:hover header {
+
+        position: relative;
+        top: 10%;
+        font-size: 32px;
+    }
+
+    .logo:hover img{
+        width: 50px;
+    }
+
+    .navigation{
+        height: 100vh;
+        width: 200px;
+        padding: 0px;
+        margin: 0%;
+        background-color: rgb(183, 253, 255);
+        transition: 0.5s;
+    }
+
+    .navigation ul{
+        display: block;
+        position: absolute;
+        top: 10%;
+        padding: 5px;
+    }
+    
+    .navigation-li{
+        /* border:  2px solid red; */
+        display: block;
+        margin: 10px;
+    }
+
+    .main-panal{
+        margin: 0%;
+        padding: 0%;
+    }
+
+    .navigation .fa-solid{
+        display: block;
+        margin: 10px;
+        cursor: pointer;
+        font-size: 22px;
+    }
+
+    .main-panal .fa-solid-plus-div{
+        display: inline;
+    }
+    
+    .main-panal .fa-solid-plus{
+        display: block;
+        position: absolute;
+        right: 40px;
+        top: 40%;
+        align-items: center;
+    }
+
+    .main-panal .fa-solid-close{
+        position: absolute;
+        right: 30px;
+        top: 10px;
+        align-items: center;
+    }
+}

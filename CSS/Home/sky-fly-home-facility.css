@@ -1,0 +1,55 @@
+.Facility{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+}
+
+.Facility h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+
+.Facility p{
+    width: 100%;
+    margin: 2% 5%;
+}
+
+.Facility .facility-main{
+    display: flex;
+    overflow: hidden;
+    flex-basis: auto;
+    /* border: 2px solid rebeccapurple; */
+    margin: 20px;
+    border-radius: 20px;
+}
+
+.Facility .facility-main img{
+    display: block;
+}
+
+.facility-div{
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 10px;
+    transition: 0.5s;
+}
+
+.facility-div:hover{
+    transform: translate(0,-2%);
+}
+
+.facility-div header{
+    position: absolute;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 26px;
+    margin: 10px;
+    display: flex;
+}
+
+@media(max-width: 700px) {
+
+    .Facility .facility-main{
+        flex-direction: column;
+    }
+}

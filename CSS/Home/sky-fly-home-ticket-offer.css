@@ -1,0 +1,53 @@
+/* -------------------ticket with offer------------------- */
+
+
+.ticket-h1 {
+    font-size: 33px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.ticket-p {
+    text-align: center;
+}
+
+.ticket-type {
+    text-align: center;
+    margin: 10px;
+    /* border: 2px solid red; */
+    border-radius: 10px;
+    padding: 20px;
+    background-color: rgb(205, 255, 220);
+    transition: 0.5s;
+}
+
+.ticket-type:hover {
+    transform: translate(0%, -2%);
+    background-color: rgba(125, 229, 255, 0.514);
+    translate: 0.5s;
+}
+
+.ticket-type-parant {
+
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    box-sizing: border-box;
+    justify-content: space-between;
+}
+
+@media(max-width: 700px) {
+
+    .ticket-section {
+        margin: auto;
+        align-items: center;
+    }
+
+    .ticket-type-parant {
+        flex-direction: column;
+        margin-left:auto;
+        margin-right: auto;
+    }
+}
